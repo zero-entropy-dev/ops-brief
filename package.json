@@ -1,0 +1,22 @@
+{
+  "name": "ops-brief",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Ops Brief - consultancy operations tracker (portfolio demo)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "smoke": "node scripts/smoke.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "cookie-session": "^2.1.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "node-cron": "^3.0.3",
+    "resend": "^4.1.2"
+  }
+}
