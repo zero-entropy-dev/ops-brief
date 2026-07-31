@@ -2,7 +2,7 @@
 
 > Ops board for a small consultancy — open actions, filters, CSV export, Monday morning email brief. Working software with runbook and smoke checklist. Demo seeded as Northbridge Advisory.
 
-**Status:** MVP. Live demo: TBD after deploy.
+**Status:** MVP live. **[Live demo](https://ops-brief-production.up.railway.app/)** · [Source on GitHub](https://github.com/zero-entropy-dev/ops-brief)
 
 ---
 

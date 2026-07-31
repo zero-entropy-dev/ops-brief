@@ -1,6 +1,6 @@
 # Ops Brief - agent instructions
 
-Portfolio #3 under `business/`. MVP - harden complete; deploy TBD.
+Portfolio #3 under `business/`. MVP live: https://ops-brief-production.up.railway.app/
 
 ## Role
 
@@ -42,4 +42,4 @@ See non-goals in `BRAINSTORM.md`. Do not add Clerk, React, dashboards, Slack bot
 
 ## Current state
 
-MVP local: SQLite seed, one-click session gate, CRUD + filters, triage counts, CSV export, Monday cron (Europe/London), Resend with skip-if-unconfigured, ops-desk UI. Live deploy not done.
+MVP live on Railway: SQLite seed, one-click session gate, CRUD + filters, triage counts, CSV export, Monday cron (Europe/London), Resend with skip-if-unconfigured, ops-desk UI.
