@@ -70,7 +70,7 @@ function normalizeTab(tab) {
 
 function listActions(db, { owner = "", status = "", tab = "open" } = {}) {
   const clauses = [];
-  const params = { today: todayIso() };
+  const params = {};
   const view = normalizeTab(tab);
 
   if (view === "archived") {
@@ -88,10 +88,13 @@ function listActions(db, { owner = "", status = "", tab = "open" } = {}) {
   }
 
   const where = `WHERE ${clauses.join(" AND ")}`;
-  const order =
-    view === "archived"
-      ? `ORDER BY updated_at DESC, id DESC`
-      : `ORDER BY
+  let order;
+  if (view === "archived") {
+    // Do not pass unused named params — node:sqlite rejects them.
+    order = `ORDER BY updated_at DESC, id DESC`;
+  } else {
+    params.today = todayIso();
+    order = `ORDER BY
          CASE
            WHEN due IS NOT NULL AND due != '' AND due < @today THEN 0 ELSE 1
          END,
@@ -99,6 +102,7 @@ function listActions(db, { owner = "", status = "", tab = "open" } = {}) {
          CASE WHEN due IS NULL OR due = '' THEN 1 ELSE 0 END,
          due ASC,
          id ASC`;
+  }
 
   return db.prepare(`SELECT * FROM actions ${where} ${order}`).all(params);
 }
