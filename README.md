@@ -4,6 +4,8 @@
 
 **Status:** MVP live. **[Live demo](https://ops-brief-production.up.railway.app/)** · [Source on GitHub](https://github.com/zero-entropy-dev/ops-brief)
 
+![Board](assets/hero.png)
+
 ---
 
 ## Who it is for
@@ -24,6 +26,24 @@ Fictional demo firm: **Northbridge Advisory** (boutique management consultancy).
 Handover pack: [`.env.example`](.env.example), [`handover/RUNBOOK.md`](handover/RUNBOOK.md), [`handover/SMOKE.md`](handover/SMOKE.md).
 
 Direction: [`BRAINSTORM.md`](BRAINSTORM.md). Seed fiction: [`seed/NOTES.md`](seed/NOTES.md).
+
+---
+
+## Example board
+
+### Splash
+
+![Splash](assets/splash.png)
+
+### Monday brief preview
+
+![Brief](assets/brief.png)
+
+### Walkthrough
+
+![Demo](assets/demo.gif)
+
+---
 
 ## Run locally
 
