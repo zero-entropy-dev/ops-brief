@@ -25,7 +25,7 @@ Fictional demo firm: **Northbridge Advisory** (boutique management consultancy).
 
 Handover pack: [`.env.example`](.env.example), [`handover/RUNBOOK.md`](handover/RUNBOOK.md), [`handover/SMOKE.md`](handover/SMOKE.md).
 
-Direction: [`BRAINSTORM.md`](BRAINSTORM.md). Seed fiction: [`seed/NOTES.md`](seed/NOTES.md).
+Seed fiction: [`seed/NOTES.md`](seed/NOTES.md).
 
 ---
 
